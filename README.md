@@ -8,7 +8,7 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 
 > With 12+ years of experience, I design and build fast, clean and user-friendly websites — from custom WordPress themes to modern front-end interfaces.
 
-[![LinkedIn](https://img.shields.io/badge/-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumanengbd/)
+<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn" /></a>
 [![X](https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sumanengbd)
 [![Facebook](https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sumanengbd)
 [![Gmail](https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumanengbd@gmail.com)
@@ -43,7 +43,7 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 
 ### 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,react,nodejs,wordpress,mysql,tailwind,bootstrap,jquery&theme=light)](https://skillicons.dev)
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,php,react,nodejs,wordpress,mysql,tailwind,bootstrap,jquery&theme=light" height="28" alt="My Skills" /></a>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -63,13 +63,13 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 
 ### 📊 GitHub Stats
 
-<img src="https://streak-stats.demolab.com/?user=sumanengbd&theme=transparent" alt="Suman's GitHub Streak" height="165" />
+<img src="https://streak-stats.demolab.com/?user=sumanengbd&theme=default" alt="Suman's GitHub Streak" width="100%" />
 
 ---
 
 ### 🤝 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumanengbd/)
+<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn" /></a>
 [![X](https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sumanengbd)
 [![Facebook](https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sumanengbd)
 [![Gmail](https://img.shields.io/badge/-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumanengbd@gmail.com)
