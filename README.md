@@ -1,4 +1,4 @@
-![Suman Ali](https://github.com/sumanengbd.png)
+<img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/avatar.svg" width="150" alt="Suman Ali" />
 
 # Hi there 👋, I'm Suman Ali
 
@@ -8,10 +8,10 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 
 > With 12+ years of experience, I design and build fast, clean and user-friendly websites — from custom WordPress themes to modern front-end interfaces.
 
-<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/linkedin.svg" height="20" alt="LinkedIn" /></a>
-[![X](https://img.shields.io/badge/-000000?style=flat&logo=x&logoColor=white)](https://x.com/sumanengbd)
-[![Facebook](https://img.shields.io/badge/-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sumanengbd)
-[![Gmail](https://img.shields.io/badge/-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sumanengbd@gmail.com)
+<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/linkedin-round.svg" height="32" alt="LinkedIn" /></a>
+<a href="https://x.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/x-round.svg" height="32" alt="X" /></a>
+<a href="https://www.facebook.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/facebook-round.svg" height="32" alt="Facebook" /></a>
+<a href="mailto:sumanengbd@gmail.com"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/gmail-round.svg" height="32" alt="Gmail" /></a>
 
 ---
 
@@ -67,7 +67,7 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 
 ### 🤝 Connect with Me
 
-<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/linkedin.svg" height="20" alt="LinkedIn" /></a>
-[![X](https://img.shields.io/badge/-000000?style=flat&logo=x&logoColor=white)](https://x.com/sumanengbd)
-[![Facebook](https://img.shields.io/badge/-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sumanengbd)
-[![Gmail](https://img.shields.io/badge/-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sumanengbd@gmail.com)
+<a href="https://www.linkedin.com/in/sumanengbd/"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/linkedin-round.svg" height="32" alt="LinkedIn" /></a>
+<a href="https://x.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/x-round.svg" height="32" alt="X" /></a>
+<a href="https://www.facebook.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/facebook-round.svg" height="32" alt="Facebook" /></a>
+<a href="mailto:sumanengbd@gmail.com"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/gmail-round.svg" height="32" alt="Gmail" /></a>
