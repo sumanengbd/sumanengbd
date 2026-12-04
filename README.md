@@ -12,7 +12,6 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 <a href="https://x.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/x-round.svg" height="32" alt="X" /></a>
 <a href="https://www.facebook.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/facebook-round.svg" height="32" alt="Facebook" /></a>
 <a href="mailto:sumanengbd@gmail.com"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/gmail-round.svg" height="32" alt="Gmail" /></a>
-<a href="https://www.upwork.com/freelancers/~0196405d92b05577d7"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/upwork-round.svg" height="32" alt="Upwork" /></a>
 
 ---
 
@@ -72,4 +71,3 @@ Currently at **WPPOOL** · Bangladesh · 🟢 Open to work
 <a href="https://x.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/x-round.svg" height="32" alt="X" /></a>
 <a href="https://www.facebook.com/sumanengbd"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/facebook-round.svg" height="32" alt="Facebook" /></a>
 <a href="mailto:sumanengbd@gmail.com"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/gmail-round.svg" height="32" alt="Gmail" /></a>
-<a href="https://www.upwork.com/freelancers/~0196405d92b05577d7"><img src="https://raw.githubusercontent.com/sumanengbd/sumanengbd/master/icons/upwork-round.svg" height="32" alt="Upwork" /></a>
